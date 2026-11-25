@@ -5,8 +5,10 @@ import time
 
 original_stdout = sys.stdout
 
+
 class WrongAnswer(Exception):
     pass
+
 
 def get_input(test: bool) -> list[str]:
     data = []
