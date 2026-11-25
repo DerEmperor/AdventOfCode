@@ -1,16 +1,15 @@
 #!/usr/bin/env python
 """
 Execution time:
-sum: 5,5 min
+sum: 0,3 s
 """
 from __future__ import annotations
 
-import functools
-import sys
 import time
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
-from typing import List, Tuple
+from typing import Dict, List, Tuple
+
 
 def get_input(test: bool) -> List[Tuple[str, Tuple[int, ...]]]:
     data = []
@@ -28,94 +27,78 @@ def get_input(test: bool) -> List[Tuple[str, Tuple[int, ...]]]:
     return data
 
 
-mem = {}
+def helper(springs: str, checksum: Tuple[int, ...]) -> int:
+    """
+    Count the ways to replace each '?' with '#' or '.' so that the maximal
+    runs of '#' match `checksum` exactly.
 
+    Instead of trying every one of the 2^(number of '?') combinations, scan
+    the row once from left to right and only remember, for each state, how
+    many prefixes of the already scanned part lead there.  A state is
+    (finished_groups, open_run):
 
-def get_checksum(springs: str) -> Tuple[int, ...]:
-    if len(springs) < 30:
-        res = mem.get(springs, None)
-        if res is not None:
-            return res
+        finished_groups - how many checksum groups are already complete
+        open_run        - length of the '#' run currently being extended
 
-    res = []
-    i = 0
-    while i < len(springs):
-        assert springs[i] != '?'
-        if springs[i] == '#':
-            cnt = 1
-            i += 1
-            while i < len(springs) and springs[i] == '#':
-                cnt += 1
-                i += 1
-            res.append(cnt)
-        i += 1
-    res = tuple(res)
-    if len(springs) < 30:
-        mem[springs] = res
-    return res
-
-
-def str_repl(string: str, i: int, c: str):
-    return string[:i] + c + string[i + 1:]
-
-
-def helper(springs: str, checksum: Tuple[int, ...], i: int) -> int:
-    while i < len(springs) and springs[i] != '?':
-        i += 1
-
-    if i == len(springs):
-        if checksum == get_checksum(springs):
-            return 1
-        else:
-            return 0
-
-    part_checksum = get_checksum(springs[:i])
-    if len(part_checksum) > len(checksum):
-        return 0
-    if len(part_checksum) > 1 and part_checksum[:-1] != checksum[:len(part_checksum) - 1]:
-        return 0
-    if len(part_checksum) > 0 and part_checksum[-1] > checksum[len(part_checksum) - 1]:
-        return 0
-
-    new_springs = str_repl(springs, i, '#')
-    a = helper(new_springs, checksum, i + 1)
-    new_springs = str_repl(springs, i, '.')
-    b = helper(new_springs, checksum, i + 1)
-    return a + b
+    Two prefixes ending in the same state are interchangeable for the rest of
+    the row, so they are counted together instead of being explored
+    separately.  The '#' transition may not make the open run longer than the
+    group it belongs to, and the '.' transition closes the run, which must
+    then match that group's length exactly.  The number of states per
+    character is bounded by (number of groups + 1) * (longest group + 1), so
+    the whole row takes roughly linear instead of exponential time.
+    """
+    n_groups = len(checksum)
+    ways: Dict[Tuple[int, int], int] = {(0, 0): 1}
+    for c in springs:
+        next_ways: Dict[Tuple[int, int], int] = {}
+        for (j, run), count in ways.items():
+            if c in '#?':
+                # '#' extends the open group, but not past its target length
+                if j < n_groups and run < checksum[j]:
+                    key = (j, run + 1)
+                    next_ways[key] = next_ways.get(key, 0) + count
+            if c in '.?':
+                # '.' closes the open group (which must then match exactly)
+                # or continues the gap between two groups
+                if run == 0:
+                    key = (j, 0)
+                    next_ways[key] = next_ways.get(key, 0) + count
+                elif j < n_groups and run == checksum[j]:
+                    key = (j + 1, 0)
+                    next_ways[key] = next_ways.get(key, 0) + count
+        ways = next_ways
+    # valid end states: all groups are finished, or the last group is exactly
+    # completed by the end of the row (no trailing '.' required)
+    total = ways.get((n_groups, 0), 0)
+    if n_groups > 0:
+        total += ways.get((n_groups - 1, checksum[-1]), 0)
+    return total
 
 
 def helper_caller(args: Tuple[str, Tuple[int, ...]]) -> int:
     springs, checksum = args
-    return helper(springs, checksum, 0)
+    return helper(springs, checksum)
 
 
 def helper_caller2(args: Tuple[str, Tuple[int, ...]]) -> int:
     springs, checksum = args
     springs = ((springs + '?') * 5)[:-1]
     checksum = checksum * 5
-    return helper(springs, checksum, 0)
+    return helper(springs, checksum)
 
 
 def main(test: bool):
     data = get_input(test)
-    single_thread = False
     for part, fun in [(1, helper_caller), (2, helper_caller2)]:
-        # single thread
-        sum = 0
-        if single_thread:
-            for i, chunk in enumerate(data):
-                res = helper_caller2(chunk)
+        total = 0
+        i = 0
+        with ProcessPoolExecutor() as executor:
+            for possible_arrangements in executor.map(fun, data):
+                total += possible_arrangements
+                i += 1
                 print('\rprogress:', i, '/', len(data), end='', flush=True)
-                sum += res
-        else:
-            i = 0
-            with ProcessPoolExecutor() as executor:
-                for possible_arrangements in executor.map(fun, data):
-                    sum += possible_arrangements
-                    i += 1
-                    print('\rprogress:', i, '/', len(data), end='', flush=True)
-                    sys.stdout.flush()
-        print('\rpart ', part, ':', sum)
+        print('\rpart ', part, ':', total)
 
 
 if __name__ == '__main__':
