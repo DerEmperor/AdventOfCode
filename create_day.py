@@ -7,7 +7,7 @@ def main():
     year = int(sys.argv[1])
     day = int(sys.argv[2])
 
-    env = Environment(loader=FileSystemLoader("."))
+    env = Environment(loader=FileSystemLoader("."), keep_trailing_newline=True)
     template = env.get_template("template.py.jinja2")
 
     with open(f"{year}/{day:02}.py", "w") as f:
