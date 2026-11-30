@@ -13,7 +13,7 @@ from typing import Dict, List, Tuple
 
 def get_input(test: bool) -> List[Tuple[str, Tuple[int, ...]]]:
     data = []
-    filename = f"inputs/{Path(__file__).stem}{'_test' if test else ''}.txt"
+    filename = f"inputs_2023/{Path(__file__).stem}{'_test' if test else ''}.txt"
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

@@ -14,7 +14,7 @@ NEXT_DIRECTION = {
 
 def get_input(test: bool):
     data = []
-    filename = 'inputs/12_test_3.txt' if test else 'inputs/12.txt'
+    filename = 'inputs_2024/12_test_3.txt' if test else 'inputs_2024/12.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

@@ -28,7 +28,7 @@ B_O = [
 
 
 def get_input(test: bool) -> str:
-    filename = 'inputs/17_test.txt' if test else 'inputs/17.txt'
+    filename = 'inputs_2022/17_test.txt' if test else 'inputs_2022/17.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
     return input_[0].strip()

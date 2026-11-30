@@ -34,7 +34,7 @@ def get_input(test: bool):
     warehouse = []
     robot = None
     moves = []
-    filename = 'inputs/15_test_2.txt' if test else 'inputs/15.txt'
+    filename = 'inputs_2024/15_test_2.txt' if test else 'inputs_2024/15.txt'
     with open(filename, 'r') as file:
         for y, line in enumerate(file):
             warehouse.append([])

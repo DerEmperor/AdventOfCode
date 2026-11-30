@@ -78,7 +78,7 @@ class Hand:
 
 def get_input(test: bool) -> List[Hand]:
     data = []
-    filename = 'inputs/07_test.txt' if test else 'inputs/07.txt'
+    filename = 'inputs_2023/07_test.txt' if test else 'inputs_2023/07.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

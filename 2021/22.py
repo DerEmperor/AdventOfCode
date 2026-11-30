@@ -99,10 +99,10 @@ def part2(instructions) -> int:
 
 def main():
     filenames = [
-        ('small Test', 'inputs/22_input_test.txt', 39, 39),
-        ('big Test', 'inputs/22_input_test2.txt', 590784, None),
-        ('very big Test', 'inputs/22_input_test3.txt', 474140, 2758514936282235),
-        ('real', 'inputs/22_input.txt', 561032, None),
+        ('small Test', 'inputs_2021/22_input_test.txt', 39, 39),
+        ('big Test', 'inputs_2021/22_input_test2.txt', 590784, None),
+        ('very big Test', 'inputs_2021/22_input_test3.txt', 474140, 2758514936282235),
+        ('real', 'inputs_2021/22_input.txt', 561032, None),
     ]
     regex = re.compile(r'(on|off) x=(-?\d+)\.\.(-?\d+),y=(-?\d+)\.\.(-?\d+),z=(-?\d+)\.\.(-?\d+)')
     for msg, filename, solution0, solution1 in filenames:

@@ -5,7 +5,7 @@ from scanf import scanf
 
 
 def main():
-    with open('inputs/17_input.txt', 'r') as file:
+    with open('inputs_2021/17_input.txt', 'r') as file:
         input_ = file.readlines()
 
     target = scanf("target area: x=%d..%d, y=%d..%d\n", input_[0])

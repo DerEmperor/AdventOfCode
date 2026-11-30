@@ -23,7 +23,7 @@ class Blueprint(NamedTuple):
 
 def get_input(test: bool) -> list[Blueprint]:
     blueprints = []
-    filename = 'inputs/19_test.txt' if test else 'inputs/19.txt'
+    filename = 'inputs_2022/19_test.txt' if test else 'inputs_2022/19.txt'
     re_blueprint = re.compile(
         r"Blueprint (\d+): "
         r"Each ore robot costs (\d+) ore. Each clay robot costs (\d+) ore. "

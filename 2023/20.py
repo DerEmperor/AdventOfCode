@@ -65,7 +65,7 @@ class Conjunction(Module):
 def get_input(test: bool) -> tuple[list[str], dict[str, Module]]:
     bc: list[str] | None = None
     modules: dict[str, Module] = {}
-    filename = 'inputs/20_test.txt' if test else 'inputs/20.txt'
+    filename = 'inputs_2023/20_test.txt' if test else 'inputs_2023/20.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

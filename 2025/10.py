@@ -44,7 +44,7 @@ class Machine:
 
 def get_input(test: bool) -> List[Machine]:
     data = []
-    filename = 'inputs/10_test.txt' if test else 'inputs/10.txt'
+    filename = 'inputs_2025/10_test.txt' if test else 'inputs_2025/10.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

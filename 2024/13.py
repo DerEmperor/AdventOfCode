@@ -12,7 +12,7 @@ re_input = re.compile(
 
 def get_input(test: bool):
     data = []
-    filename = 'inputs/13_test.txt' if test else 'inputs/13.txt'
+    filename = 'inputs_2024/13_test.txt' if test else 'inputs_2024/13.txt'
     with open(filename, 'r') as file:
         input_ = file.read()
     for match in re_input.finditer(input_):

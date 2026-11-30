@@ -54,7 +54,7 @@ class Converter:
 
 
 def get_input(test):
-    filename = 'inputs/05_test.txt' if test else 'inputs/05.txt'
+    filename = 'inputs_2023/05_test.txt' if test else 'inputs_2023/05.txt'
     with open(filename, 'r') as file:
         input_ = file.read()[:-1].split('\n\n')
         seeds = [int(x) for x in input_[0].split(' ')[1:]]

@@ -8,7 +8,7 @@ Coordinate = Tuple[int, int, int]
 
 def get_input(test: bool) -> List[Coordinate]:
     data = []
-    filename = 'inputs/08_test.txt' if test else 'inputs/08.txt'
+    filename = 'inputs_2025/08_test.txt' if test else 'inputs_2025/08.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

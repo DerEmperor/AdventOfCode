@@ -15,8 +15,8 @@ def add_frame(data: List[List[str]], char: str) -> List[List[str]]:
 
 def main():
     # read data
-    #with open('inputs/20_input_test.txt', 'r') as file:
-    with open('inputs/20_input.txt', 'r') as file:
+    #with open('inputs_2021/20_input_test.txt', 'r') as file:
+    with open('inputs_2021/20_input.txt', 'r') as file:
         input_ = file.readlines()
     iea = input_[0][:-1]
     data = []

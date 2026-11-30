@@ -5,7 +5,7 @@ from collections import defaultdict
 
 def get_input(test: bool):
     data = defaultdict(int)
-    filename = 'inputs/11_test.txt' if test else 'inputs/11.txt'
+    filename = 'inputs_2024/11_test.txt' if test else 'inputs_2024/11.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
     for x in input_[0][:-1].split(' '):

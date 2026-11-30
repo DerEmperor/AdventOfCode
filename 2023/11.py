@@ -6,7 +6,7 @@ import time
 
 def get_input(test: bool):
     data = []
-    filename = 'inputs/11_test.txt' if test else 'inputs/11.txt'
+    filename = 'inputs_2023/11_test.txt' if test else 'inputs_2023/11.txt'
     with open(filename, 'r') as file:
         input_ = file.read()
         data = [list(s) for s in input_.split('\n')[:-1]]

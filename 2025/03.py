@@ -5,7 +5,7 @@ from typing import List
 
 def get_input(test: bool) -> List[List[int]]:
     data = []
-    filename = 'inputs/03_test.txt' if test else 'inputs/03.txt'
+    filename = 'inputs_2025/03_test.txt' if test else 'inputs_2025/03.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

@@ -34,7 +34,7 @@ class WrongAnswer(Exception):
 
 def get_input(test: bool) -> str:
     data = []
-    filename = 'inputs/23_test.txt' if test else 'inputs/23.txt'
+    filename = 'inputs_2021/23_test.txt' if test else 'inputs_2021/23.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

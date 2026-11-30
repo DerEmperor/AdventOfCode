@@ -50,7 +50,7 @@ class Monkey:
 
 
 def get_input(test):
-    filename = 'inputs/11_test.txt' if test else 'inputs/11.txt'
+    filename = 'inputs_2022/11_test.txt' if test else 'inputs_2022/11.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
     input_.append('\n')

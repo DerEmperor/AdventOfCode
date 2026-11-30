@@ -25,7 +25,7 @@ class Valve:
 
 
 def get_input(test):
-    filename = 'inputs/16_test.txt' if test else 'inputs/16.txt'
+    filename = 'inputs_2022/16_test.txt' if test else 'inputs_2022/16.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
 

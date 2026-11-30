@@ -63,7 +63,7 @@ def get_permutation(beacon, permutation):
 
 
 def main():
-    with open('inputs/19_input.txt', 'r') as file:
+    with open('inputs_2021/19_input.txt', 'r') as file:
         input_ = file.readlines()
 
     beacons_by_scanners = []

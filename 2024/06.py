@@ -16,7 +16,7 @@ directions = [(0, -1), (1, 0), (0, 1), (-1, 0)]  # (x, y)
 def get_input(test: bool):
     obstructions = set()
     start = None
-    filename = 'inputs/06_test.txt' if test else 'inputs/06.txt'
+    filename = 'inputs_2024/06_test.txt' if test else 'inputs_2024/06.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
     dimensions = (len(input_[0]), len(input_))

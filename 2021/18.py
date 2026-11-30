@@ -103,7 +103,7 @@ def get_magnitude(number):
 
 
 def main():
-    with open('inputs/18_input.txt', 'r') as file:
+    with open('inputs_2021/18_input.txt', 'r') as file:
         input_ = file.readlines()
     numbers = [x[:-1].replace('[', '(').replace(']', ')') for x in input_]
 

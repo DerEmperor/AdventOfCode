@@ -1,15 +1,15 @@
 [submodule "2022/AdventOfCodeInputs2022"]
-	path = 2022/inputs
+	path = 2022/inputs_2022
 	url = git@github.com:DerEmperor/AdventOfCodeInputs2022.git
 [submodule "2021/AdventOfCodeInputs2021"]
-	path = 2021/inputs
+	path = 2021/inputs_2021
 	url = git@github.com:DerEmperor/AdventOfCodeInputs2021.git
 [submodule "2023/AdventOfCodeInputs2023"]
-	path = 2023/inputs
+	path = 2023/inputs_2023
 	url = git@github.com:DerEmperor/AdventOfCodeInputs2023.git
 [submodule "2024/inputs"]
-	path = 2024/inputs
+	path = 2024/inputs_2024
 	url = git@github.com:DerEmperor/AdventOfCodeInputs2024.git
 [submodule "2025/inputs"]
-	path = 2025/inputs
+	path = 2025/inputs_2025
 	url = git@github.com:DerEmperor/AdventOfCodeInputs2025.git

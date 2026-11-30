@@ -18,7 +18,7 @@ t_hail = tuple[t_coords, t_coords]
 
 def get_input(test: bool) -> list[t_hail]:
     data = []
-    filename = 'inputs/24_test.txt' if test else 'inputs/24.txt'
+    filename = 'inputs_2023/24_test.txt' if test else 'inputs_2023/24.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

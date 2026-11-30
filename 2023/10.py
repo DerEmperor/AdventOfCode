@@ -29,7 +29,7 @@ class IllegalPath(Exception):
 
 def get_input(test: bool):
     data = []
-    filename = 'inputs/10_test7.txt' if test else 'inputs/10.txt'
+    filename = 'inputs_2023/10_test7.txt' if test else 'inputs_2023/10.txt'
     with open(filename, 'r') as file:
         input_ = file.read()
         data = input_.split('\n')[:-1]

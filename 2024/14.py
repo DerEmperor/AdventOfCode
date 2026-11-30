@@ -53,7 +53,7 @@ class Robot:
 
 def get_input(test: bool):
     data = []
-    filename = 'inputs/14_test.txt' if test else 'inputs/14.txt'
+    filename = 'inputs_2024/14_test.txt' if test else 'inputs_2024/14.txt'
     with open(filename, 'r') as file:
         input_ = file.read()
     for match in re_input.finditer(input_):

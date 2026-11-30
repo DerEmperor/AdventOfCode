@@ -8,7 +8,7 @@ from typing import List, Tuple
 
 def get_input(test: bool):
     designs = []
-    filename = 'inputs/19_test.txt' if test else 'inputs/19.txt'
+    filename = 'inputs_2024/19_test.txt' if test else 'inputs_2024/19.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         towels = input_[0][:-1].split(', ')

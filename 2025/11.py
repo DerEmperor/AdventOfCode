@@ -14,7 +14,7 @@ class WrongAnswer(Exception):
 
 def get_input(test: bool, cnt: str = '') -> Dict[str, List[str]]:
     devices = {}
-    filename = f'inputs/11_test{cnt}.txt' if test else 'inputs/11.txt'
+    filename = f'inputs_2025/11_test{cnt}.txt' if test else 'inputs_2025/11.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

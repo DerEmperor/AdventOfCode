@@ -68,7 +68,7 @@ class Sensor:
 
 
 def get_input(test):
-    filename = 'inputs/15_test.txt' if test else 'inputs/15.txt'
+    filename = 'inputs_2022/15_test.txt' if test else 'inputs_2022/15.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
     regex = re.compile(r'Sensor at x=(-?\d+), y=(-?\d+): closest beacon is at x=(-?\d+), y=(-?\d+)\n')

@@ -6,7 +6,7 @@ from typing import List, Tuple
 def get_input(test: bool) -> Tuple[List[range], List[int]]:
     ranges = []
     numbers = []
-    filename = 'inputs/05_test.txt' if test else 'inputs/05.txt'
+    filename = 'inputs_2025/05_test.txt' if test else 'inputs_2025/05.txt'
     with open(filename, 'r') as file:
         for line in file:
             if line == '\n':

@@ -40,7 +40,7 @@ RIGHT = Coords(1, 1)
 part1 = True
 
 def get_input(test):
-    filename = 'inputs/14_test.txt' if test else 'inputs/14.txt'
+    filename = 'inputs_2022/14_test.txt' if test else 'inputs_2022/14.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
 

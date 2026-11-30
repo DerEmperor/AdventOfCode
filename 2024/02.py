@@ -5,7 +5,7 @@ from operator import truediv
 
 def get_input(test):
     data = []
-    filename = 'inputs/02_test.txt' if test else 'inputs/02.txt'
+    filename = 'inputs_2024/02_test.txt' if test else 'inputs_2024/02.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

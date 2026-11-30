@@ -29,7 +29,7 @@ scores2 = {
 
 
 def get_input(test: bool) -> List[Tuple[str, str]]:
-    filename = 'inputs/02_test.txt' if test else 'inputs/02.txt'
+    filename = 'inputs_2022/02_test.txt' if test else 'inputs_2022/02.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
     res = []

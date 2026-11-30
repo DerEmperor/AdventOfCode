@@ -14,7 +14,7 @@ RL = {'L': 0, 'R': 1}
 
 def get_input(test: bool):
     data = {}
-    filename = 'inputs/08_test.txt' if test else 'inputs/08.txt'
+    filename = 'inputs_2023/08_test.txt' if test else 'inputs_2023/08.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         rl = input_[0][:-1]

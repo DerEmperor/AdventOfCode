@@ -20,7 +20,7 @@ class Cell(Enum):
 
 def get_input(test: bool) -> list[list[Cell]]:
     data = []
-    filename = 'inputs/14_test.txt' if test else 'inputs/14.txt'
+    filename = 'inputs_2023/14_test.txt' if test else 'inputs_2023/14.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

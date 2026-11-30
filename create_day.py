@@ -11,10 +11,10 @@ def main():
     template = env.get_template("template.py.jinja2")
 
     with open(f"{year}/{day:02}.py", "w") as f:
-        f.write(template.render(day=f'{day:02}'))
+        f.write(template.render(day=f'{day:02}', year=year))
 
-    open(f"{year}/inputs/{day:02}.txt", "w").close()
-    open(f"{year}/inputs/{day:02}_test.txt", "w").close()
+    open(f"{year}/inputs_{year}/{day:02}.txt", "w").close()
+    open(f"{year}/inputs_{year}/{day:02}_test.txt", "w").close()
 
 
 if __name__ == '__main__':

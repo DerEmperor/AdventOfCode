@@ -2,7 +2,7 @@ import time
 
 
 def get_fuel_linear():
-    with open("inputs/07_input.txt", "r") as file:
+    with open("inputs_2021/07_input.txt", "r") as file:
         data = file.readlines()
 
     crabs = []
@@ -28,7 +28,7 @@ def get_fuel_linear():
 
 
 def get_fuel_quadratic():
-    with open("inputs/07_input.txt", "r") as file:
+    with open("inputs_2021/07_input.txt", "r") as file:
         data = file.readlines()
 
     crabs = []

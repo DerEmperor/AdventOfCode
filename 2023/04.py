@@ -3,7 +3,7 @@ import time
 
 def get_input(test):
     data = []
-    filename = 'inputs/04_test.txt' if test else 'inputs/04.txt'
+    filename = 'inputs_2023/04_test.txt' if test else 'inputs_2023/04.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

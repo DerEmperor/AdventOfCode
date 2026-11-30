@@ -12,7 +12,7 @@ class WrongAnswer(Exception):
 
 
 def get_input(test: bool) -> list[str]:
-    filename = 'inputs/15_test.txt' if test else 'inputs/15.txt'
+    filename = 'inputs_2023/15_test.txt' if test else 'inputs_2023/15.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         data = input_[0].strip().split(',')

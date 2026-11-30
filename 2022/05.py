@@ -3,7 +3,7 @@ import re
 
 
 def get_input(test):
-    filename = 'inputs/05_test.txt' if test else 'inputs/05.txt'
+    filename = 'inputs_2022/05_test.txt' if test else 'inputs_2022/05.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
     index = re.compile(r'( \d+ {2})+')

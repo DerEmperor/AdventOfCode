@@ -16,7 +16,7 @@ t_block = tuple[t_coord, t_coord]
 
 def get_input(test: bool) -> list[t_block]:
     data = []
-    filename = 'inputs/22_test.txt' if test else 'inputs/22.txt'
+    filename = 'inputs_2023/22_test.txt' if test else 'inputs_2023/22.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

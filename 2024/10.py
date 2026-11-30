@@ -7,7 +7,7 @@ from typing import List, Tuple
 
 def get_input(test: bool):
     data = []
-    filename = 'inputs/10_test.txt' if test else 'inputs/10.txt'
+    filename = 'inputs_2024/10_test.txt' if test else 'inputs_2024/10.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

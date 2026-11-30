@@ -4,7 +4,7 @@ import numpy as np
 
 
 def main():
-    with open('inputs/13_input.txt', 'r') as file:
+    with open('inputs_2021/13_input.txt', 'r') as file:
         input_ = file.readlines()
 
     # process input

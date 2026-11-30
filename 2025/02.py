@@ -7,7 +7,7 @@ re_part2 = re.compile(r'(.+)\1+')
 
 def get_input(test: bool) -> List[Tuple[int, int]]:
     data = []
-    filename = 'inputs/02_test.txt' if test else 'inputs/02.txt'
+    filename = 'inputs_2025/02_test.txt' if test else 'inputs_2025/02.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for id_range in input_[0][:-1].split(','):

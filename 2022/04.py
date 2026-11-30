@@ -3,7 +3,7 @@ import re
 
 
 def get_input(test):
-    filename = 'inputs/04_test.txt' if test else 'inputs/04.txt'
+    filename = 'inputs_2022/04_test.txt' if test else 'inputs_2022/04.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
     regex = re.compile(r'(\d+)-(\d+),(\d+)-(\d+)\n')

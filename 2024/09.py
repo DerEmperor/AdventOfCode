@@ -13,7 +13,7 @@ class File:
 
 
 def get_input(test: bool):
-    filename = 'inputs/09_test.txt' if test else 'inputs/09.txt'
+    filename = 'inputs_2024/09_test.txt' if test else 'inputs_2024/09.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
     return [int(x) for x in input_[0][:-1]]

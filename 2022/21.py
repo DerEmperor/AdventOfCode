@@ -18,7 +18,7 @@ class IllegalDivision(Exception):
 
 def get_input(test: bool) -> dict[str, str | int | None]:
     data = {}
-    filename = 'inputs/21_test.txt' if test else 'inputs/21.txt'
+    filename = 'inputs_2022/21_test.txt' if test else 'inputs_2022/21.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

@@ -16,7 +16,7 @@ class WrongAnswer(Exception):
 
 def get_input(test: bool) -> List[Coordinates]:
     data = []
-    filename = 'inputs/09_test.txt' if test else 'inputs/09.txt'
+    filename = 'inputs_2025/09_test.txt' if test else 'inputs_2025/09.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

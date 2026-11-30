@@ -61,7 +61,7 @@ class Pos:
 
 def get_input(test: bool):
     antennas = defaultdict(list)
-    filename = 'inputs/08_test.txt' if test else 'inputs/08.txt'
+    filename = 'inputs_2024/08_test.txt' if test else 'inputs_2024/08.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         dimensions = (len(input_[0]) - 1, len(input_))

@@ -2,7 +2,7 @@ import time
 
 
 def main():
-    with open('inputs/12_input.txt', 'r') as file:
+    with open('inputs_2021/12_input.txt', 'r') as file:
         input_ = file.readlines()
 
     connections = dict()

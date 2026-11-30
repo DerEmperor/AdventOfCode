@@ -19,7 +19,7 @@ git submodule update --init --recursive
 
 ## add submodule for new year
 ```bash
-git submodule add git@github.com:DerEmperor/AdventOfCodeInputs2026.git ./2026/inputs
+git submodule add git@github.com:DerEmperor/AdventOfCodeInputs2026.git ./2026/inputs_2026
 ```
 
 ## pull submodule

@@ -4,7 +4,7 @@ import numpy as np
 
 
 def get_input(test):
-    filename = 'inputs/08_test.txt' if test else 'inputs/08.txt'
+    filename = 'inputs_2022/08_test.txt' if test else 'inputs_2022/08.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
 

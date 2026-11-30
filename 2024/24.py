@@ -14,7 +14,7 @@ class WrongAnswer(Exception):
 def get_input(test: bool) -> tuple[dict[str, int], dict[str, tuple[str, str, str]]]:
     inputs = {}
     instructions = {}
-    filename = 'inputs/24_test3.txt' if test else 'inputs/24.txt'
+    filename = 'inputs_2024/24_test3.txt' if test else 'inputs_2024/24.txt'
     with open(filename, 'r') as file:
         for line in file:
             if line == '\n':

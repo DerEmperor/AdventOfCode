@@ -6,7 +6,7 @@ from typing import Tuple, Set
 
 def get_input(test: bool) -> Set[Tuple[int, int]]:
     data = set()
-    filename = 'inputs/04_test.txt' if test else 'inputs/04.txt'
+    filename = 'inputs_2025/04_test.txt' if test else 'inputs_2025/04.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for y, line in enumerate(input_):

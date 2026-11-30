@@ -23,7 +23,7 @@ class Direction(Enum):
 
 def get_input(test: bool):
     data = []
-    filename = 'inputs/16_test_2.txt' if test else 'inputs/16.txt'
+    filename = 'inputs_2024/16_test_2.txt' if test else 'inputs_2024/16.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

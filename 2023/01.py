@@ -16,7 +16,7 @@ NUMBERS = {
 
 def get_input(test):
     data = []
-    filename = 'inputs/01_test_1.txt' if test else 'inputs/01.txt'
+    filename = 'inputs_2023/01_test_1.txt' if test else 'inputs_2023/01.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

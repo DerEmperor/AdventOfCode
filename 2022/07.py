@@ -56,7 +56,7 @@ class File:
 
 
 def get_input(test: bool) -> List[str]:
-    filename = 'inputs/07_test.txt' if test else 'inputs/07.txt'
+    filename = 'inputs_2022/07_test.txt' if test else 'inputs_2022/07.txt'
     with open(filename, 'r') as file:
         input_ = file.read()
     return input_.split('\n')[:-1]

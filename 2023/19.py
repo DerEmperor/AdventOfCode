@@ -19,7 +19,7 @@ class Part(NamedTuple):
 
 
 def get_input(test: bool) -> tuple[dict[str, list[str | tuple[str, str, int, str]]], list[Part]]:
-    filename = 'inputs/19_test.txt' if test else 'inputs/19.txt'
+    filename = 'inputs_2023/19_test.txt' if test else 'inputs_2023/19.txt'
     with open(filename, 'r') as file:
         workflows: dict[str, list[str | tuple[str, str, int, str]]] = {}
         for line in file:

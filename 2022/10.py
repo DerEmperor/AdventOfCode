@@ -4,7 +4,7 @@ import numpy as np
 
 
 def get_input(test):
-    filename = 'inputs/10_test.txt' if test else 'inputs/10.txt'
+    filename = 'inputs_2022/10_test.txt' if test else 'inputs_2022/10.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
     # input_ = ['noop\n', 'addx 3\n', 'addx -5\n']

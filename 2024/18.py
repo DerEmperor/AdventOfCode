@@ -6,7 +6,7 @@ DIRECTIONS = [(0, 1), (1, 0), (0, -1), (-1, 0)]
 
 def get_input(test: bool):
     data = []
-    filename = 'inputs/18_test.txt' if test else 'inputs/18.txt'
+    filename = 'inputs_2024/18_test.txt' if test else 'inputs_2024/18.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
         for line in input_:

@@ -16,7 +16,7 @@ class D100Determ:
 
 
 def get_input(test: bool) -> Tuple[int, int]:
-    filename = 'inputs/21_input_test.txt' if test else 'inputs/21_input.txt'
+    filename = 'inputs_2021/21_input_test.txt' if test else 'inputs_2021/21_input.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
 

@@ -13,7 +13,7 @@ class WrongAnswer(Exception):
 
 def get_input(test: bool) -> dict[str, list[str]]:
     graph: dict[str, list[str]] = {}
-    filename = 'inputs/25_test.txt' if test else 'inputs/25.txt'
+    filename = 'inputs_2023/25_test.txt' if test else 'inputs_2023/25.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
     for line in input_:

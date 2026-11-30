@@ -6,7 +6,7 @@ re_mul = re.compile(r"mul\((\d+),(\d+)\)|do\(\)|don't\(\)")
 
 
 def get_input(test):
-    filename = 'inputs/03_test_1.txt' if test else 'inputs/03.txt'
+    filename = 'inputs_2024/03_test_1.txt' if test else 'inputs_2024/03.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
     return ''.join(input_)

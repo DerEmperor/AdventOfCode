@@ -72,7 +72,7 @@ class Computer:
 
 
 def get_input(test: bool):
-    filename = 'inputs/17_test_2.txt' if test else 'inputs/17.txt'
+    filename = 'inputs_2024/17_test_2.txt' if test else 'inputs_2024/17.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
 

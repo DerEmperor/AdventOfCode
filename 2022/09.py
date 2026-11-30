@@ -68,7 +68,7 @@ def print_grid(head, tail):
 
 
 def get_input(test):
-    filename = 'inputs/09_test2.txt' if test else 'inputs/09.txt'
+    filename = 'inputs_2022/09_test2.txt' if test else 'inputs_2022/09.txt'
     with open(filename, 'r') as file:
         input_ = file.readlines()
 
