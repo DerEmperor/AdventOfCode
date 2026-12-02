@@ -16,3 +16,6 @@
 [submodule "2026/inputs_2026"]
 	path = 2026/inputs_2026
 	url = git@github.com:DerEmperor/AdventOfCodeInputs2026.git
+[submodule "2020/inputs_2020"]
+	path = 2020/inputs_2020
+	url = git@github.com:DerEmperor/AdventOfCodeInputs2020.git
